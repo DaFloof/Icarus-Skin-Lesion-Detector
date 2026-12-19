@@ -75,6 +75,12 @@ Fewer than 1 in 200 cancers were labeled "Not dangerous" on any test set.
 
 ## Usage
 
+### Launch the Model (Recommended)
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/DaFloof/Icarus-Skin-Lesion-Detector/blob/main/Icarus_Colab.ipynb)
+
+### Or Launch the Model Locally
+
 Install the requirements first:
 
 ```bash
