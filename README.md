@@ -9,6 +9,21 @@ tags:
 - skin-cancer
 - skin-lesion
 - medical-imaging
+- melanoma
+- basal-cell-carcinoma
+- squamous-cell-carcinoma
+- actinic-keratosis
+- nevus
+- dermoscopy
+- skin-disease
+- cancer
+- cancer-ai
+- skin-cancer-ai
+- medical-ai
+- ham10000
+- isic
+- fitzpatrick17k
+- healthcare
 metrics:
 - accuracy
 ---
@@ -203,9 +218,9 @@ print(predict("example.jpg"))
 ## Limitations
 
 - **This model is not a medical device and cannot officially diagnose anything. If a spot on your skin worries you, always see a doctor. A medical professional's advice should always outweigh the advice of this model.**
-- The model is tuned to only sort into one of the six categories listed above. Other lesions or skin conditions, such as a rash, wart, or other type of skin lesion, gets forcefully sorted into one of those categories.
+- The model is tuned to only sort into one of the six categories listed above. Other lesions or skin conditions, such as a rash, wart, or other type of skin lesion, get forcefully sorted into one of those categories.
 - The model was trained to be extremely cautious and therefore sends many harmless spots to a doctor.
-- Blurry, dark or overexposed photos will cause the model to give less reliable results.
+- Blurry, dark, or overexposed photos will cause the model to give less reliable results.
 
 ## Acknowledgments
 
